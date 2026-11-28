@@ -22,7 +22,6 @@ I have specialist experience in Retail and Restaurant systems (POS, ordering & k
 - PostgreSQL
 - REST API Design
 - CI/CD (GitLab)
-- UI/UX (Figma, Canva)
 
 ---
 
